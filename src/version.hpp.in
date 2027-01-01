@@ -1,0 +1,2 @@
+#pragma once
+#define INSTALLER_VERSION "@PROJECT_VERSION@"

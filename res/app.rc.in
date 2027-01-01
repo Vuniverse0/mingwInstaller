@@ -1,0 +1,29 @@
+#include <windows.h>
+1 ICON "@PROJECT_SOURCE_DIR@/res/icon.ico"
+1 RT_MANIFEST "@CMAKE_CURRENT_BINARY_DIR@/generated/app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Vuniverse"
+            VALUE "FileDescription", "MinGW-W64 Installer"
+            VALUE "FileVersion", "@PROJECT_VERSION@"
+            VALUE "InternalName", "mingwInstaller"
+            VALUE "LegalCopyright", "Apache License 2.0"
+            VALUE "OriginalFilename", "mingwInstaller.exe"
+            VALUE "ProductName", "MinGW-W64 Installer"
+            VALUE "ProductVersion", "@PROJECT_VERSION@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
